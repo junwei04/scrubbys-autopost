@@ -16,5 +16,29 @@
     "dir": "posts/set56",
     "script": "post_carousel.py",
     "scheduled_utc": "2026-12-04T11:30:00"
+  },
+  {
+    "name": "Set 58 (Wipe The Wardrobe First Carousel)",
+    "dir": "posts/set58",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-07T11:30:00"
+  },
+  {
+    "name": "Set 59 (Pre Move In Inside The Kitchen Reel)",
+    "dir": "posts/set59",
+    "script": "post_instagram.py",
+    "scheduled_utc": "2026-12-09T11:30:00"
+  },
+  {
+    "name": "Set 60 (Festive Rush Which Clean Carousel)",
+    "dir": "posts/set60",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-11T11:30:00"
+  },
+  {
+    "name": "Set 61 (Spring Clean Add Ons Carousel)",
+    "dir": "posts/set61",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-14T11:30:00"
   }
 ]

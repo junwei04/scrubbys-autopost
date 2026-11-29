@@ -1,9 +1,9 @@
 name: Post Set 61 - Spring Clean Add Ons Carousel
 
 on:
-  # schedule trigger withheld pending Jun Wei's confirmation
-  # schedule:
-  #   - cron: '30 11 14 12 *'
+  # approved by Jun Wei 2026-11-29 ("schedule it")
+  schedule:
+    - cron: '30 11 14 12 *'
   workflow_dispatch:
 
 jobs:
