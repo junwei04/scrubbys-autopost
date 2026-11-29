@@ -1,9 +1,9 @@
 name: Post Set 65 - Where My Aunty Looks First Carousel
 
 on:
-  # schedule trigger withheld pending Jun Wei's confirmation
-  # schedule:
-  #   - cron: '30 11 21 12 *'
+  # approved by Jun Wei 2026-11-29 ("looks good, approved", Sets 64 and 65)
+  schedule:
+    - cron: '30 11 21 12 *'
   workflow_dispatch:
 
 jobs:

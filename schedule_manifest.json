@@ -12,6 +12,12 @@
     "scheduled_utc": "2026-12-02T11:30:00"
   },
   {
+    "name": "Set 64 (Deep Clean In 60 Minutes Carousel)",
+    "dir": "posts/set64",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-03T11:30:00"
+  },
+  {
     "name": "Set 56 (Spring Clean Checklist Carousel)",
     "dir": "posts/set56",
     "script": "post_carousel.py",
@@ -52,5 +58,11 @@
     "dir": "posts/set63",
     "script": "post_carousel.py",
     "scheduled_utc": "2026-12-18T11:30:00"
+  },
+  {
+    "name": "Set 65 (Where My Aunty Looks First Carousel)",
+    "dir": "posts/set65",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-21T11:30:00"
   }
 ]
