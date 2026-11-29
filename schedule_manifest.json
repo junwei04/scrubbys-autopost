@@ -40,5 +40,17 @@
     "dir": "posts/set61",
     "script": "post_carousel.py",
     "scheduled_utc": "2026-12-14T11:30:00"
+  },
+  {
+    "name": "Set 62 (What Customers Wrote Carousel)",
+    "dir": "posts/set62",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-16T11:30:00"
+  },
+  {
+    "name": "Set 63 (Night Before Move In Carousel)",
+    "dir": "posts/set63",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-18T11:30:00"
   }
 ]

@@ -1,9 +1,9 @@
 name: Post Set 63 - Night Before Move In Carousel
 
 on:
-  # schedule trigger withheld pending Jun Wei's confirmation
-  # schedule:
-  #   - cron: '30 11 18 12 *'
+  # approved by Jun Wei 2026-11-29 ("approve 62-63")
+  schedule:
+    - cron: '30 11 18 12 *'
   workflow_dispatch:
 
 jobs:
