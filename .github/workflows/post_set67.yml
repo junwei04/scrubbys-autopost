@@ -1,6 +1,7 @@
 name: Post Set 67 - The Cleanest Sofa In Singapore Carousel
 
 on:
+  # WITHDRAWN: rejected by Jun Wei on 2026-12-05 (he could not tell what the post was about), never posted. The wrapped item does not read as a sofa and the photos did not carry the joke.
   # schedule trigger withheld pending Jun Wei's confirmation
   # schedule:
   #   - cron: '30 11 25 12 *'
