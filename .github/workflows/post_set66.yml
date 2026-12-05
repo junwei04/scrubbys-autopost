@@ -1,9 +1,9 @@
 name: Post Set 66 - How Do You Clean The Top Row Carousel
 
 on:
-  # schedule trigger withheld pending Jun Wei's confirmation
-  # schedule:
-  #   - cron: '30 11 23 12 *'
+  # approved by Jun Wei 2026-12-05 (both approved: thats more like it)
+  schedule:
+    - cron: '30 11 23 12 *'
   workflow_dispatch:
 
 jobs:

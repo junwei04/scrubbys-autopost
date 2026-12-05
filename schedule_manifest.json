@@ -58,5 +58,17 @@
     "dir": "posts/set65",
     "script": "post_carousel.py",
     "scheduled_utc": "2026-12-21T11:30:00"
+  },
+  {
+    "name": "Set 66 (How Do You Clean The Top Row Carousel)",
+    "dir": "posts/set66",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-23T11:30:00"
+  },
+  {
+    "name": "Set 68 (When It Went Wrong Carousel)",
+    "dir": "posts/set68",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-28T11:30:00"
   }
 ]
