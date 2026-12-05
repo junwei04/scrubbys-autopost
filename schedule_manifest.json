@@ -1,11 +1,5 @@
 [
   {
-    "name": "Set 55 (Clean Before The Movers Carousel)",
-    "dir": "posts/set55",
-    "script": "post_carousel.py",
-    "scheduled_utc": "2026-11-30T11:30:00"
-  },
-  {
     "name": "Set 57 (What A Deep Clean Covers Reel)",
     "dir": "posts/set57",
     "script": "post_instagram.py",

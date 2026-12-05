@@ -2,8 +2,10 @@ name: Post Set 56 - Spring Clean Checklist Carousel
 
 on:
   # approved by Jun Wei 2026-11-29 ("approve set 55-57")
-  schedule:
-    - cron: '30 11 4 12 *'
+  # schedule switched off after this set posted: a day and month cron has no year, so it would fire again next year and
+  # the already posted check only looks at the last 10 posts (retire_posted_sets.py). Original lines kept below.
+  # schedule:
+  #   - cron: '30 11 4 12 *'
   workflow_dispatch:
 
 jobs:
