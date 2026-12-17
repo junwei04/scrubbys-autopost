@@ -1,9 +1,10 @@
 name: Post Set 63 - Night Before Move In Carousel
 
 on:
-  # approved by Jun Wei 2026-11-29 ("approve 62-63")
-  schedule:
-    - cron: '30 11 18 12 *'
+  # WITHDRAWN: pulled by Jun Wei on 2026-12-17 before it posted (he wants more recent reviews used instead of these older ones), never posted. Its photos stay unused in public.
+  # schedule trigger withheld pending Jun Wei's confirmation
+  # schedule:
+  #   - cron: '30 11 18 12 *'
   workflow_dispatch:
 
 jobs:
