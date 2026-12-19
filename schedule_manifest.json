@@ -48,6 +48,12 @@
     "scheduled_utc": "2026-12-16T11:30:00"
   },
   {
+    "name": "Set 71 (Recent Google Reviews Carousel)",
+    "dir": "posts/set71",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2026-12-19T11:30:00"
+  },
+  {
     "name": "Set 65 (Where My Aunty Looks First Carousel)",
     "dir": "posts/set65",
     "script": "post_carousel.py",
