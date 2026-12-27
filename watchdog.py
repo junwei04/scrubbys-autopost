@@ -34,6 +34,8 @@ it works, the watchdog is the safety net when it doesn't.
 import json, os, subprocess, sys
 from datetime import datetime, timezone, timedelta
 
+import facebook_page
+
 GRACE_MINUTES = 15      # don't fire until this long after scheduled time
 MAX_RETRY_HOURS = 48    # stop auto-retrying after this long, escalate instead
 
@@ -56,7 +58,8 @@ def tg(msg):
 
 
 def is_already_posted(entry):
-    """Checks Instagram for a matching-caption post. Used to decide whether to
+    """Checks Instagram (and the Facebook Page where the set goes there too) for
+    a matching-caption post. Used to decide whether to
     skip silently (already done) before attempting anything, so the watchdog
     never sends a false 'still not posted' alarm for something that actually
     succeeded, and never re-runs a post script unnecessarily."""
@@ -72,7 +75,17 @@ def is_already_posted(entry):
     )
     if r.status_code != 200:
         return False
-    return any((m.get("caption") or "").startswith(needle) for m in r.json().get("data", []))
+    if not any((m.get("caption") or "").startswith(needle) for m in r.json().get("data", [])):
+        return False
+    # Photo sets booked from 28 Dec 2026 also go to the Facebook Page. Instagram alone does not count as done,
+    # otherwise a failed Facebook post would never be retried.
+    if entry["script"] == "post_carousel.py" and facebook_page.wanted(entry["dir"]):
+        try:
+            return facebook_page.already_posted(os.environ["PAGE_ID"], page_token, caption)
+        except Exception as e:
+            print(f"{entry['name']}: {e}", flush=True)
+            return False
+    return True
 
 
 def main():

@@ -1,0 +1,24 @@
+name: Facebook check (hidden test post, nothing public)
+
+on:
+  workflow_dispatch:
+    inputs:
+      set_dir:
+        description: 'Set folder to test with, e.g. posts/set68'
+        required: true
+        default: 'posts/set68'
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: pip install requests
+      - run: python fb_check.py "$SET_DIR"
+        env:
+          SET_DIR: ${{ inputs.set_dir }}
+          PAGE_TOKEN: ${{ secrets.PAGE_TOKEN }}
+          PAGE_ID: ${{ secrets.PAGE_ID }}
