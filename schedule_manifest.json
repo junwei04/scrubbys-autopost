@@ -10,5 +10,23 @@
     "dir": "posts/set69",
     "script": "post_carousel.py",
     "scheduled_utc": "2026-12-30T11:30:00"
+  },
+  {
+    "name": "Set 70 (Price List Carousel)",
+    "dir": "posts/set70",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2027-01-01T11:30:00"
+  },
+  {
+    "name": "Set 72 (Card Shop Floor Reel)",
+    "dir": "posts/set72",
+    "script": "post_instagram.py",
+    "scheduled_utc": "2027-01-04T11:30:00"
+  },
+  {
+    "name": "Set 73 (Before We Arrive Checklist)",
+    "dir": "posts/set73",
+    "script": "post_carousel.py",
+    "scheduled_utc": "2027-01-06T11:30:00"
   }
 ]

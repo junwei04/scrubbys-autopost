@@ -1,9 +1,9 @@
 name: Post Set 70 - Price List Carousel
 
 on:
-  # schedule trigger withheld pending Jun Wei's confirmation
-  # schedule:
-  #   - cron: '30 11 1 1 *'
+  # approved by the owner 2026-12-27 (sets 70, 72, 73)
+  schedule:
+    - cron: '30 11 1 1 *'
   workflow_dispatch:
 
 jobs:

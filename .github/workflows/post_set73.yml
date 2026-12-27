@@ -1,9 +1,9 @@
 name: Post Set 73 - Before We Arrive Checklist
 
 on:
-  # schedule trigger withheld pending Jun Wei's confirmation
-  # schedule:
-  #   - cron: '30 11 6 1 *'
+  # approved by the owner 2026-12-27 (sets 70, 72, 73)
+  schedule:
+    - cron: '30 11 6 1 *'
   workflow_dispatch:
 
 jobs:
