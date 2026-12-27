@@ -34,6 +34,10 @@ try:
     ok = got.get("is_published") is False and pictures == len(urls) and got.get("message") == caption and not visible
 finally:
     for obj in ([post_id] if post_id else []) + photo_ids:
+        # deleting the post takes its photos with it, so only delete what is still there
+        if requests.get(f"{fb.GRAPH}/{obj}", params={"fields": "id"}, headers=auth, timeout=60).status_code != 200:
+            print(f"  already gone: {obj}")
+            continue
         d = requests.delete(f"{fb.GRAPH}/{obj}", headers=auth, timeout=60)
         print(f"  removed {obj}: {d.status_code} {d.text[:120]}")
 
